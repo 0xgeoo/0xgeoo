@@ -1,7 +1,7 @@
 <h1 align="center">Hai, saya 0x_geoo 👋</h1>
 
 <p align="center">
-  <b>Junior Penetration Tester</b> • <b>Web Security & Python</b> • <b>CTF Player</b>
+  <b>Junior Penetration Tester</b> • <b>Web Security & Python</b> 
 </p>
 
 <p align="center">
